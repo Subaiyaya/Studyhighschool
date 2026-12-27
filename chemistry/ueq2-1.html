@@ -227,25 +227,36 @@ body.hide-pre .pre{display:none}
 <table>
 <thead>
 <tr>
-<th>溫度（°C）</th>
-<th>15</th>
-<th>20</th>
-<th>25</th>
-<th>30</th>
-<th>45</th>
+<th>溫度（℃）</th>
+<th>K<sub>w</sub>（近似值）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>K<sub>w</sub>（題本濃度乘積近似）</td>
+<td>15</td>
 <td>4.5×10⁻¹⁵</td>
+</tr>
+<tr>
+<td>20</td>
 <td>6.8×10⁻¹⁵</td>
+</tr>
+<tr>
+<td>25</td>
 <td>1.0×10⁻¹⁴</td>
-<td>1.8×10⁻¹⁴</td>
+</tr>
+<tr>
+<td>30</td>
+<td>1.47×10⁻¹⁴</td>
+</tr>
+<tr>
+<td>45</td>
 <td>4.0×10⁻¹⁴</td>
 </tr>
 </tbody>
 </table>
+<div class="box box-warn erratum"><strong>原書印錯，已更正：</strong>原本印 30 ℃ 的 Kw 為 1.8×10⁻¹⁴，常壓下約為 1.47×10⁻¹⁴。</div>
+
+<p>怎麼想：把 1.47×10⁻¹⁴ 取負對數，pKw 約為 13.83。純水的 pH 是它的一半，約 6.92。個別題目另給 Kw 時，用題目給的值。</p>
 <p>加酸或加鹼後，原先等量的關係可能改變。以 NaOH 稀溶液為例，Na⁺ 濃度為 c，電中性要求 [OH⁻]＝c＋[H⁺]。若 c 接近或小於 √K<sub>w</sub>，兩項都要計入。稀釋會使 c 趨近 0，兩種離子也趨近等量。若在 25°C 把 10⁻⁸ M NaOH 的 c 直接當 [OH⁻]，會算出 pH＝6，這與加入的 Na⁺ 要由較多 OH⁻ 補償矛盾。</p>
 <details class="formula"><summary><span class="f-eq">先試：25°C 已知 [H⁺]＝10⁻⁵ M，[OH⁻] 為何？</span><span class="f-tag">自我檢查</span><span class="f-hint">為什麼？</span></summary>
 <div class="f-body"><p>[OH⁻]＝10⁻¹⁴/10⁻⁵＝10⁻⁹ M。乘積仍為 10⁻¹⁴，兩個濃度可以相差四個數量級。</p></div></details>
